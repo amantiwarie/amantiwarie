@@ -1,98 +1,71 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:39d353&height=220&section=header&text=Aman%20Tiwari&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Associate%20Software%20Engineer%20%C2%B7%20Java%20Full%20Stack&descAlignY=58&animation=fadeIn" width="100%" alt="Aman Tiwari, Associate Software Engineer, Java Full Stack" />
 
-<h1>Hi 👋, I'm Aman Tiwari</h1>
-<h3>Associate Software Engineer · Java Full Stack Developer</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Spring+Boot+%2B+Microservices;Event-driven+systems+with+Kafka;Fast+APIs+with+Redis+%2B+PostgreSQL;450%2B+DSA+problems+solved" alt="Spring Boot, microservices, Kafka, Redis, PostgreSQL, 450+ DSA problems" />
 
-<p><b>Java</b> · <b>Spring Boot</b> · <b>Microservices</b> · <b>Kafka</b> · <b>Redis</b> · <b>PostgreSQL</b> · <b>AWS</b></p>
+<br/>
 
-<p>
-  <a href="https://linkedin.com/in/amantiwarie"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/amantiwarie"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="mailto:attiwari261@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/amantiwarie"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=amantiwarie&label=Profile%20views&color=0e75b6&style=flat" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/amantiwarie)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/amantiwarie)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:attiwari261@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/amantiwarie)
+![Profile views](https://komarev.com/ghpvc/?username=amantiwarie&label=Profile%20views&color=1f6feb&style=flat-square)
 
 </div>
 
----
+## ⚡ Impact
 
-## 👨‍💻 About Me
+<div align="center">
+
+| 🚀 **40+** | 🐞 **80+** | 🧠 **450+** | 🔥 **220+** |
+|:---:|:---:|:---:|:---:|
+| secure REST APIs shipped | production & QA defects resolved | DSA problems solved | day coding streak |
+
+</div>
+
+## 👨‍💻 About
 
 ```java
-public class AmanTiwari {
-    String role       = "Associate Software Engineer";
-    String location   = "Delhi, India";
-    String[] focus    = {"Spring Boot", "Microservices", "System Design", "Cloud & DevOps"};
-    String education  = "B.Tech CSE, Techno India University (CGPA 8.34)";
-    String funFact    = "Captained my university cricket team to a championship 🏏";
-}
+record Developer(String role, String location, String education, List<String> focus) {}
+
+var aman = new Developer(
+    "Associate Software Engineer",
+    "Delhi, India",
+    "B.Tech CSE, Techno India University (CGPA 8.34)",
+    List.of("Spring Boot", "Microservices", "System Design", "Cloud & DevOps")
+);
 ```
 
-- 🏗️ Led an **architecture overhaul** of legacy modules into a clean, layered Spring Boot codebase
-- ⚡ Shipped **40+ secure REST APIs** for search, booking, payment and user management
-- 🐞 Resolved **80+ production & QA defects** tracked through Jira in Agile/Scrum sprints
-- 🗄️ Tuned complex **PostgreSQL** queries and owned schema migrations for high-traffic tables
-- 🚀 Ship with **Jenkins CI/CD**, **Docker**, **AWS EC2** and **Nginx**
-
----
+- 🏗️ Led **architecture overhaul** of legacy modules into layered Spring Boot codebase
+- 🔐 Built APIs for search, booking, payment and user management
+- 🗄️ Tuned complex **PostgreSQL** queries, owned schema migrations for high-traffic tables
+- 🚢 Ship with **Jenkins CI/CD**, **Docker**, **AWS EC2** and **Nginx**
+- 🏏 Captained university cricket team to a championship
 
 ## 🧰 Tech Stack
 
 <div align="center">
 
-**Languages**
+**Backend**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka" alt="Java, Spring, Hibernate, Kafka" />
 
-**Backend & Frameworks**
+**Data**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_MVC_·_Data_JPA_·_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" alt="PostgreSQL, MySQL, Redis" />
 
 **Frontend**
 
-![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![JSP](https://img.shields.io/badge/JSP-E76F00?style=for-the-badge&logo=java&logoColor=white)
-
-**Databases & Caching**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,html,css,bootstrap,jquery" alt="JavaScript, HTML, CSS, Bootstrap, jQuery" />
 
 **DevOps & Tools**
 
-![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+<img src="https://skillicons.dev/icons?i=aws,docker,jenkins,nginx,maven,git,postman,idea" alt="AWS, Docker, Jenkins, Nginx, Maven, Git, Postman, IntelliJ IDEA" />
+
+<sub>Also: SQL · Spring MVC · Spring Data JPA · Spring Cloud · JWT · JUnit 5 · AngularJS · JSP · Tomcat · Jira</sub>
 
 </div>
-
----
-
-
----
 
 ## 🚀 Featured Projects
 
@@ -100,7 +73,7 @@ public class AmanTiwari {
 <tr>
 <td width="33%" valign="top">
 
-### 🛒 [Shopping Delivery Backend](https://github.com/amantiwarie/shopping_delivery)
+### 🛒 [Shopping Delivery](https://github.com/amantiwarie/shopping_delivery)
 
 Event-driven e-commerce backend with **Order, Inventory & Payment** microservices.
 
@@ -114,7 +87,7 @@ Event-driven e-commerce backend with **Order, Inventory & Payment** microservice
 </td>
 <td width="33%" valign="top">
 
-### 🏥 [Hospital Management System](https://github.com/amantiwarie/HospitalManagmentSystem)
+### 🏥 [Hospital Management](https://github.com/amantiwarie/HospitalManagmentSystem)
 
 Multi-role hospital app with **Admin, Doctor & Patient** modules.
 
@@ -143,39 +116,25 @@ Vehicle sales & billing system with **automated PDF invoices**.
 </tr>
 </table>
 
----
-
-## 📊 GitHub Stats
+## 📊 Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=amantiwarie&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amantiwarie&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=amantiwarie&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amantiwarie&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="170" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=amantiwarie&theme=tokyonight&hide_border=true" width="520" />
+<img src="https://streak-stats.demolab.com?user=amantiwarie&theme=github-dark-blue&hide_border=true" width="520" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amantiwarie&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=amantiwarie&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+
+<img src="https://leetcard.jacoblin.cool/amantiwarie?theme=dark&font=Fira%20Code&ext=heatmap" width="480" alt="LeetCode stats" />
 
 </div>
 
----
-
-## 🧠 Problem Solving
-
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/amantiwarie?theme=dark&font=Fira%20Code&ext=heatmap" width="480" />
+### 🤝 Open to backend & full-stack roles. Let's connect.
 
-**450+ DSA problems** · arrays, trees, graphs, dynamic programming · **220+ day** coding streak
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Open to backend & full-stack opportunities — let's connect!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39d353,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="" />
 
 </div>
